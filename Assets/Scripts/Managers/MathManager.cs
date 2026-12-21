@@ -40,8 +40,6 @@ public class MathManager : MonoBehaviour
         if (mathPanel != null) mathPanel.SetActive(false);
         if (blackOverlay != null) blackOverlay.SetActive(false);
 
-        // NOTE: We no longer force cursor visibility off, 
-        // allowing it to persist as the game state requires.
         PlayerInteract player = FindAnyObjectByType<PlayerInteract>();
         player?.UnlockInteraction();
     }
