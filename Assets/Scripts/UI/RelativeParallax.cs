@@ -4,8 +4,7 @@ public class RelativeParallax : MonoBehaviour
 {
     public Transform player;
 
-    // By adding [SerializeField], this becomes adjustable in the Inspector
-    // even though the variable is private to this script.
+
     [SerializeField] [Range(-1f, 1f)] 
     private float parallaxMultiplier = 0.2f; 
 
