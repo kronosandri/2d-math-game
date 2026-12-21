@@ -3,7 +3,6 @@ using UnityEngine.EventSystems;
 
 public class UIDragHandler : MonoBehaviour, IDragHandler, IPointerDownHandler
 {
-    // The panel we want to move (The MathPanel)
     [SerializeField] private RectTransform panelToMove;
     
     private Canvas canvas;
