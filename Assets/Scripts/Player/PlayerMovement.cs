@@ -13,11 +13,11 @@ public class PlayerMovement : MonoBehaviour
     private Vector2 originalColliderSize;
     private Vector2 originalColliderOffset;
     private SpriteRenderer sprite;
-    private Animator anim; // Controlled below
+    private Animator anim; 
     private float horizontalInput;
 
     private bool isGrounded;
-    // REMOVED: Duplicate horizontalInput declaration from here
+    
 
     void Awake()
     {
@@ -25,10 +25,10 @@ public class PlayerMovement : MonoBehaviour
         col = GetComponent<BoxCollider2D>();
         sprite = GetComponentInChildren<SpriteRenderer>();
         
-        // FIX: Find the Animator component sitting on the child SpriteHolder object
+        
         anim = GetComponentInChildren<Animator>();
 
-        // Save original collider stats for crouching
+       
         originalColliderSize = col.size;
         originalColliderOffset = col.offset;
     }
@@ -53,7 +53,7 @@ public class PlayerMovement : MonoBehaviour
         if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed) horizontalInput = -1;
         if (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed) horizontalInput = 1;
 
-        // ANIMATION FIX: Tell the animator whether we are trying to move or stay still
+        // Tell the animator whether we are trying to move or stay still
         bool isMoving = Mathf.Abs(horizontalInput) > 0.1f;
         UpdateAnimationState(isMoving);
 
