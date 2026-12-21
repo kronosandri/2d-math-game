@@ -1,6 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
-using System.Collections; // Required for Coroutines
+using System.Collections; 
 
 public class PlayerInteract : MonoBehaviour
 {
@@ -11,7 +11,7 @@ public class PlayerInteract : MonoBehaviour
     {
         if (GameStateManager.Instance == null) return;
         
-        // If we are in Dialogue or Puzzle mode, don't allow new interactions
+        
         if (!GameStateManager.Instance.CanMove()) return;
 
         if (Keyboard.current == null) return;
